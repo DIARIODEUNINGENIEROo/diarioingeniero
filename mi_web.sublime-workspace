@@ -8,17 +8,321 @@
 	"buffers":
 	[
 		{
-			"file": "viajes/europa/viajes1_1_irlanda_es.html",
-			"file_size": 51229,
-			"file_write_time": 134399353535621257,
+			"file": "viajes/iberia/viajes26_2_iberia_es.html",
+			"file_size": 67572,
+			"file_write_time": 134404668120892777,
 			"settings":
 			{
-				"buffer_size": 50430,
+				"buffer_size": 67385,
 				"encoding": "UTF-8",
-				"line_ending": "Windows"
+				"line_ending": "Unix"
 			},
 			"undo_stack":
 			[
+				[
+					3,
+					1,
+					"insert",
+					{
+						"characters": "01"
+					},
+					"AgAAAF6FAAAAAAAAX4UAAAAAAAACAAAAMTBfhQAAAAAAAGCFAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAYIUAAAAAAABehQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					5,
+					2,
+					"left_delete",
+					null,
+					"AgAAAOSFAAAAAAAA5IUAAAAAAAABAAAAMeOFAAAAAAAA44UAAAAAAAABAAAAMQ",
+					"AQAAAAAAAAABAAAA5YUAAAAAAADlhQAAAAAAAAAAAAAA0IZA"
+				],
+				[
+					6,
+					1,
+					"insert",
+					{
+						"characters": "02"
+					},
+					"AgAAAOOFAAAAAAAA5IUAAAAAAAAAAAAA5IUAAAAAAADlhQAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA44UAAAAAAADjhQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					9,
+					2,
+					"right_delete",
+					null,
+					"AgAAAHOFAAAAAAAAc4UAAAAAAAAUAAAARW1iYWxzZSBFbnRyZXBlw7FhcyxzhQAAAAAAAHOFAAAAAAAAAQAAACA",
+					"AQAAAAAAAAABAAAAhoUAAAAAAABzhQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					13,
+					1,
+					"right_delete",
+					null,
+					"AQAAAOSFAAAAAAAA5IUAAAAAAAAVAAAARW1iYWxzZSBFbnRyZXBlw7Fhcywg",
+					"AQAAAAAAAAABAAAA+IUAAAAAAADkhQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					21,
+					1,
+					"insert",
+					{
+						"characters": "\n"
+					},
+					"AgAAABiGAAAAAAAAGYYAAAAAAAAAAAAAGYYAAAAAAAAphgAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAGIYAAAAAAAAYhgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					23,
+					1,
+					"paste",
+					null,
+					"AQAAABmGAAAAAAAAI4cAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAGYYAAAAAAAAZhgAAAAAAAAAAAAAAAAAA"
+				],
+				[
+					26,
+					1,
+					"insert",
+					{
+						"characters": "1"
+					},
+					"AQAAAGqGAAAAAAAAa4YAAAAAAAACAAAAMDE",
+					"AQAAAAAAAAABAAAAbIYAAAAAAABqhgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					27,
+					1,
+					"left_delete",
+					null,
+					"AQAAAGqGAAAAAAAAaoYAAAAAAAABAAAAMQ",
+					"AQAAAAAAAAABAAAAa4YAAAAAAABrhgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					28,
+					1,
+					"insert",
+					{
+						"characters": "03"
+					},
+					"AgAAAGqGAAAAAAAAa4YAAAAAAAAAAAAAa4YAAAAAAABshgAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAaoYAAAAAAABqhgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					30,
+					1,
+					"left_delete",
+					null,
+					"AQAAANyGAAAAAAAA3IYAAAAAAAABAAAAMg",
+					"AQAAAAAAAAABAAAA3YYAAAAAAADdhgAAAAAAAAAAAAAA0IZA"
+				],
+				[
+					31,
+					1,
+					"insert",
+					{
+						"characters": "4"
+					},
+					"AQAAANyGAAAAAAAA3YYAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA3IYAAAAAAADchgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					38,
+					1,
+					"paste",
+					null,
+					"AQAAAAuHAAAAAAAAL4gAAAAAAAAaAAAAICAgICAgICAgICAgICAgIDxicj48YnI+ICA",
+					"AQAAAAAAAAABAAAAJYcAAAAAAAALhwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					41,
+					1,
+					"insert",
+					{
+						"characters": "Ayuntamiento,"
+					},
+					"DQAAAHOFAAAAAAAAdIUAAAAAAAAAAAAAdIUAAAAAAAB1hQAAAAAAAAAAAAB1hQAAAAAAAHaFAAAAAAAAAAAAAHaFAAAAAAAAd4UAAAAAAAAAAAAAd4UAAAAAAAB4hQAAAAAAAAAAAAB4hQAAAAAAAHmFAAAAAAAAAAAAAHmFAAAAAAAAeoUAAAAAAAAAAAAAeoUAAAAAAAB7hQAAAAAAAAAAAAB7hQAAAAAAAHyFAAAAAAAAAAAAAHyFAAAAAAAAfYUAAAAAAAAAAAAAfYUAAAAAAAB+hQAAAAAAAAAAAAB+hQAAAAAAAH+FAAAAAAAAAAAAAH+FAAAAAAAAgIUAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAc4UAAAAAAABzhQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					42,
+					1,
+					"insert",
+					{
+						"characters": " "
+					},
+					"AQAAAICFAAAAAAAAgYUAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAgIUAAAAAAACAhQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					43,
+					2,
+					"left_delete",
+					null,
+					"AgAAAICFAAAAAAAAgIUAAAAAAAABAAAAIH+FAAAAAAAAf4UAAAAAAAABAAAALA",
+					"AQAAAAAAAAABAAAAgYUAAAAAAACBhQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					44,
+					1,
+					"insert",
+					{
+						"characters": " de"
+					},
+					"AwAAAH+FAAAAAAAAgIUAAAAAAAAAAAAAgIUAAAAAAACBhQAAAAAAAAAAAACBhQAAAAAAAIKFAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAf4UAAAAAAAB/hQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					45,
+					1,
+					"insert",
+					{
+						"characters": " "
+					},
+					"AQAAAIKFAAAAAAAAg4UAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAgoUAAAAAAACChQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					48,
+					1,
+					"insert",
+					{
+						"characters": "Iglesia"
+					},
+					"BwAAAPSFAAAAAAAA9YUAAAAAAAAAAAAA9YUAAAAAAAD2hQAAAAAAAAAAAAD2hQAAAAAAAPeFAAAAAAAAAAAAAPeFAAAAAAAA+IUAAAAAAAAAAAAA+IUAAAAAAAD5hQAAAAAAAAAAAAD5hQAAAAAAAPqFAAAAAAAAAAAAAPqFAAAAAAAA+4UAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA9IUAAAAAAAD0hQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					49,
+					1,
+					"insert",
+					{
+						"characters": " de"
+					},
+					"AwAAAPuFAAAAAAAA/IUAAAAAAAAAAAAA/IUAAAAAAAD9hQAAAAAAAAAAAAD9hQAAAAAAAP6FAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA+4UAAAAAAAD7hQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					50,
+					1,
+					"insert",
+					{
+						"characters": " "
+					},
+					"AQAAAP6FAAAAAAAA/4UAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA/oUAAAAAAAD+hQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					53,
+					1,
+					"insert",
+					{
+						"characters": "Embalse"
+					},
+					"BwAAAJqGAAAAAAAAm4YAAAAAAAAAAAAAm4YAAAAAAACchgAAAAAAAAAAAACchgAAAAAAAJ2GAAAAAAAAAAAAAJ2GAAAAAAAAnoYAAAAAAAAAAAAAnoYAAAAAAACfhgAAAAAAAAAAAACfhgAAAAAAAKCGAAAAAAAAAAAAAKCGAAAAAAAAoYYAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAmoYAAAAAAACahgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					54,
+					1,
+					"insert",
+					{
+						"characters": " de"
+					},
+					"AwAAAKGGAAAAAAAAooYAAAAAAAAAAAAAooYAAAAAAACjhgAAAAAAAAAAAACjhgAAAAAAAKSGAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAoYYAAAAAAAChhgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					55,
+					1,
+					"insert",
+					{
+						"characters": " "
+					},
+					"AQAAAKSGAAAAAAAApYYAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAApIYAAAAAAACkhgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					61,
+					1,
+					"paste",
+					null,
+					"AQAAABaHAAAAAAAAIYcAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAFocAAAAAAAAWhwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					64,
+					1,
+					"paste",
+					null,
+					"AQAAALyHAAAAAAAAx4cAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAvIcAAAAAAAC8hwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					67,
+					1,
+					"paste",
+					null,
+					"AQAAADiIAAAAAAAAQ4gAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAOIgAAAAAAAA4iAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					70,
+					1,
+					"insert",
+					{
+						"characters": "6"
+					},
+					"AQAAAKiHAAAAAAAAqYcAAAAAAAABAAAAMw",
+					"AQAAAAAAAAABAAAAqYcAAAAAAACohwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					73,
+					1,
+					"insert",
+					{
+						"characters": "7"
+					},
+					"AQAAACSIAAAAAAAAJYgAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAJIgAAAAAAAAkiAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					74,
+					1,
+					"right_delete",
+					null,
+					"AQAAACWIAAAAAAAAJYgAAAAAAAABAAAANA",
+					"AQAAAAAAAAABAAAAJYgAAAAAAAAliAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					81,
+					1,
+					"insert",
+					{
+						"characters": "\n"
+					},
+					"AgAAAFSHAAAAAAAAVYcAAAAAAAAAAAAAVYcAAAAAAABlhwAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAVIcAAAAAAABUhwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					83,
+					1,
+					"paste",
+					null,
+					"AQAAAFWHAAAAAAAA+ocAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAVYcAAAAAAABVhwAAAAAAAAAAAAAAAAAA"
+				],
+				[
+					86,
+					1,
+					"insert",
+					{
+						"characters": "5"
+					},
+					"AQAAAKeHAAAAAAAAqIcAAAAAAAABAAAANA",
+					"AQAAAAAAAAABAAAAp4cAAAAAAACohwAAAAAAAAAAAAAAAPC/"
+				]
 			]
 		}
 	],
@@ -183,6 +487,32 @@
 	],
 	"file_history":
 	[
+		"/G/Documentos/diarioingeniero/viajes/iberia/viajes26_5_iberia_es.html",
+		"/G/Documentos/diarioingeniero/viajes/iberia/viajes30_2_iberia_es.html",
+		"/G/Documentos/diarioingeniero/viajes/iberia/viajes26_3_iberia_es.html",
+		"/G/Documentos/diarioingeniero/viajes/iberia/viajes30_1_iberia_es.html",
+		"/G/Documentos/diarioingeniero/viajes/iberia/viajes26_1_iberia_es.html",
+		"/G/Documentos/diarioingeniero/viajes/iberia/viajes30_1_iberia_en.html",
+		"/G/Documentos/diarioingeniero/viajes/iberia/viajes28_1_iberia_es.html",
+		"/G/Documentos/diarioingeniero/viajes/iberia/viajes27_3_iberia_es.html",
+		"/G/Documentos/diarioingeniero/viajes/iberia/viajes27_4_iberia_es.html",
+		"/G/Documentos/diarioingeniero/viajes/iberia/viajes19_1_iberia_es.html",
+		"/G/Documentos/diarioingeniero/viajes/iberia/viajes19_iberia_es.html",
+		"/G/Documentos/diarioingeniero/viajes/iberia/viajes22_1_iberia_es.html",
+		"/G/Documentos/diarioingeniero/viajes/iberia/viajes21_1_iberia_es.html",
+		"/G/Documentos/diarioingeniero/viajes/iberia/viajes20_1_iberia_es.html",
+		"/G/Documentos/diarioingeniero/viajes/iberia/viajes24_4_iberia_es.html",
+		"/G/Documentos/diarioingeniero/viajes/iberia/viajes25_1_iberia_es.html",
+		"/G/Documentos/diarioingeniero/viajes/iberia/viajes24_1_iberia_es.html",
+		"/G/Documentos/diarioingeniero/viajes/iberia/viajes24_2_iberia_es.html",
+		"/G/Documentos/diarioingeniero/viajes/iberia/viajes24_3_iberia_es.html",
+		"/G/Documentos/diarioingeniero/viajes/iberia/viajes24_iberia_es.html",
+		"/G/Documentos/diarioingeniero/viajes/iberia/viajes23_1_iberia_es.html",
+		"/G/Documentos/diarioingeniero/viajes/europa/viajes1_1_irlanda_es.html",
+		"/G/Documentos/diarioingeniero/index.html",
+		"/G/Documentos/diarioingeniero/viajes/iberia/viajes25_iberia_es.html",
+		"/G/Documentos/diarioingeniero/viajes/iberia/viajes25_1_iberia_en.html",
+		"/G/Documentos/diarioingeniero/blog_10_es.html",
 		"/C/Program Files/Git/ReleaseNotes.html",
 		"/G/Documentos/diarioingeniero/viajes/europa/viajes1_5_irlanda_es.html",
 		"/G/Documentos/diarioingeniero/viajes/europa/viajes1_4_irlanda_es.html",
@@ -201,7 +531,6 @@
 		"/C/Users/Sergio/AppData/Local/Temp/Rar$EXa21176.19311.rartemp/viajes10_1_iberia_en.html",
 		"/G/Documentos/diarioingeniero/viajes/iberia/viajes10_1_iberia_en.html",
 		"/C/Users/Sergio/AppData/Local/Temp/Rar$EXa1544.10243.rartemp/index.en.html",
-		"/G/Documentos/diarioingeniero/viajes/europa/viajes1_1_irlanda_es.html",
 		"/G/Documentos/diarioingeniero/viajes/iberia/viajes10_1_iberia_es.html",
 		"/C/Users/Sergio/AppData/Local/Temp/Rar$EXa22568.969.rartemp/index.es.html",
 		"/G/Documentos/diarioingeniero/viajes/europa/viajes_europa_es.html",
@@ -223,9 +552,7 @@
 		"/G/Documentos/diarioingeniero/viajes/iberia/viajes26_iberia_en.html",
 		"/G/Documentos/diarioingeniero/viajes/iberia/viajes26_iberia_es.html",
 		"/G/Documentos/diarioingeniero/viajes/iberia/viajes25_iberia_en.html",
-		"/G/Documentos/diarioingeniero/viajes/iberia/viajes25_iberia_es.html",
 		"/G/Documentos/diarioingeniero/viajes/iberia/viajes24_iberia_en.html",
-		"/G/Documentos/diarioingeniero/viajes/iberia/viajes24_iberia_es.html",
 		"/G/Documentos/diarioingeniero/viajes/iberia/viajes23_iberia_es.html",
 		"/G/Documentos/diarioingeniero/viajes/iberia/viajes23_iberia_en.html",
 		"/G/Documentos/diarioingeniero/viajes/iberia/viajes22_iberia_es.html",
@@ -287,34 +614,11 @@
 		"/G/Documentos/diarioingeniero/blog/blog16_uk_stratford_es.html",
 		"/G/Documentos/diarioingeniero/blog/blog17_es_canarias_es.html",
 		"/G/Documentos/diarioingeniero/blog/blog16_uk_fleet_en.html",
-		"/G/Documentos/diarioingeniero/blog/blog16_uk_fleet_es.html",
-		"/G/Documentos/diarioingeniero/blog/blog16_fr_toulouse_es.html",
-		"/G/Documentos/diarioingeniero/blog/blog16_fr_toulouse_en.html",
-		"/G/Documentos/diarioingeniero/blog/blog16_es_launch_es.html",
-		"/G/Documentos/diarioingeniero/blog/blog16_es_launch_en.html",
-		"/G/Documentos/diarioingeniero/blog/blog16_es_backspain_en.html",
-		"/G/Documentos/diarioingeniero/blog/blog16_es_backspain_es.html",
-		"/G/Documentos/diarioingeniero/blog/blog16_uk_london_en.html",
-		"/G/Documentos/diarioingeniero/viajes/iberia/viajes11_iberia_en.html",
-		"/G/Documentos/diarioingeniero/blog_11_es.html",
-		"/G/Documentos/diarioingeniero/blog_03_en.html",
-		"/G/Documentos/diarioingeniero/blog_03_es.html",
-		"/G/Documentos/diarioingeniero/viajes/iberia/viajes11_5_iberia_es.html",
-		"/G/Documentos/diarioingeniero/blog_10_es.html",
-		"/G/Documentos/diarioingeniero/blog_09_es.html",
-		"/G/Documentos/diarioingeniero/viajes/iberia/viajes9_7_iberia_en.html",
-		"/G/Documentos/diarioingeniero/viajes/iberia/viajes9_iberia_es.html",
-		"/G/Documentos/diarioingeniero/viajes/iberia/viajes9_iberia_en.html",
-		"/G/Documentos/diarioingeniero/viajes/iberia/viajes9_5_iberia_en.html",
-		"/G/Documentos/diarioingeniero/viajes/iberia/viajes2_iberia_es.html",
-		"/G/Documentos/diarioingeniero/viajes/iberia/viajes30_1_iberia_es.html",
-		"/G/Documentos/diarioingeniero/viajes/iberia/viajes2_0_iberia_es.html",
-		"/G/Documentos/diarioingeniero/viajes/iberia/viajes31_1_iberia_es.html",
-		"/G/Documentos/diarioingeniero/viajes/iberia/viajes30_5_iberia_es.html"
+		"/G/Documentos/diarioingeniero/blog/blog16_uk_fleet_es.html"
 	],
 	"find":
 	{
-		"height": 48.5714285714
+		"height": 36.0
 	},
 	"find_in_files":
 	{
@@ -612,20 +916,20 @@
 			[
 				{
 					"buffer": 0,
-					"file": "viajes/europa/viajes1_1_irlanda_es.html",
+					"file": "viajes/iberia/viajes26_2_iberia_es.html",
 					"selected": true,
 					"semi_transient": false,
 					"settings":
 					{
-						"buffer_size": 50430,
+						"buffer_size": 67385,
 						"regions":
 						{
 						},
 						"selection":
 						[
 							[
-								12556,
-								12572
+								34728,
+								34728
 							]
 						],
 						"settings":
@@ -637,24 +941,24 @@
 								{
 									"1":
 									[
-										12635,
-										12641
+										34740,
+										34741
 									]
 								},
 								"icon":
 								{
 									"1":
 									[
-										"Packages/BracketHighlighter/icons/tag.png",
-										"region.orangish"
+										"Packages/BracketHighlighter/icons/double_quote.png",
+										"region.greenish"
 									]
 								},
 								"open":
 								{
 									"1":
 									[
-										12557,
-										12563
+										34688,
+										34689
 									]
 								},
 								"unmatched":
@@ -724,7 +1028,7 @@
 							"translate_tabs_to_spaces": true
 						},
 						"translation.x": 0.0,
-						"translation.y": 2377.14285714,
+						"translation.y": 6054.85714286,
 						"zoom_level": 1.0
 					},
 					"stack_index": 0,
@@ -861,7 +1165,7 @@
 	"show_open_files": false,
 	"show_tabs": true,
 	"side_bar_visible": true,
-	"side_bar_width": 349.0,
+	"side_bar_width": 344.0,
 	"status_bar_visible": true,
 	"template_settings":
 	{
