@@ -8,320 +8,24 @@
 	"buffers":
 	[
 		{
-			"file": "viajes/iberia/viajes26_2_iberia_es.html",
-			"file_size": 67572,
-			"file_write_time": 134404668120892777,
+			"file": "blog/blog26_es_la_linea_es.html",
+			"file_size": 28799,
+			"file_write_time": 134410687602014402,
 			"settings":
 			{
-				"buffer_size": 67385,
+				"buffer_size": 28319,
 				"encoding": "UTF-8",
-				"line_ending": "Unix"
+				"line_ending": "Windows"
 			},
 			"undo_stack":
 			[
 				[
-					3,
-					1,
-					"insert",
-					{
-						"characters": "01"
-					},
-					"AgAAAF6FAAAAAAAAX4UAAAAAAAACAAAAMTBfhQAAAAAAAGCFAAAAAAAAAAAAAA",
-					"AQAAAAAAAAABAAAAYIUAAAAAAABehQAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					5,
-					2,
-					"left_delete",
-					null,
-					"AgAAAOSFAAAAAAAA5IUAAAAAAAABAAAAMeOFAAAAAAAA44UAAAAAAAABAAAAMQ",
-					"AQAAAAAAAAABAAAA5YUAAAAAAADlhQAAAAAAAAAAAAAA0IZA"
-				],
-				[
-					6,
-					1,
-					"insert",
-					{
-						"characters": "02"
-					},
-					"AgAAAOOFAAAAAAAA5IUAAAAAAAAAAAAA5IUAAAAAAADlhQAAAAAAAAAAAAA",
-					"AQAAAAAAAAABAAAA44UAAAAAAADjhQAAAAAAAAAAAAAAAPC/"
-				],
-				[
 					9,
 					2,
-					"right_delete",
-					null,
-					"AgAAAHOFAAAAAAAAc4UAAAAAAAAUAAAARW1iYWxzZSBFbnRyZXBlw7FhcyxzhQAAAAAAAHOFAAAAAAAAAQAAACA",
-					"AQAAAAAAAAABAAAAhoUAAAAAAABzhQAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					13,
-					1,
-					"right_delete",
-					null,
-					"AQAAAOSFAAAAAAAA5IUAAAAAAAAVAAAARW1iYWxzZSBFbnRyZXBlw7Fhcywg",
-					"AQAAAAAAAAABAAAA+IUAAAAAAADkhQAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					21,
-					1,
-					"insert",
-					{
-						"characters": "\n"
-					},
-					"AgAAABiGAAAAAAAAGYYAAAAAAAAAAAAAGYYAAAAAAAAphgAAAAAAAAAAAAA",
-					"AQAAAAAAAAABAAAAGIYAAAAAAAAYhgAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					23,
-					1,
-					"paste",
-					null,
-					"AQAAABmGAAAAAAAAI4cAAAAAAAAAAAAA",
-					"AQAAAAAAAAABAAAAGYYAAAAAAAAZhgAAAAAAAAAAAAAAAAAA"
-				],
-				[
-					26,
-					1,
-					"insert",
-					{
-						"characters": "1"
-					},
-					"AQAAAGqGAAAAAAAAa4YAAAAAAAACAAAAMDE",
-					"AQAAAAAAAAABAAAAbIYAAAAAAABqhgAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					27,
-					1,
 					"left_delete",
 					null,
-					"AQAAAGqGAAAAAAAAaoYAAAAAAAABAAAAMQ",
-					"AQAAAAAAAAABAAAAa4YAAAAAAABrhgAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					28,
-					1,
-					"insert",
-					{
-						"characters": "03"
-					},
-					"AgAAAGqGAAAAAAAAa4YAAAAAAAAAAAAAa4YAAAAAAABshgAAAAAAAAAAAAA",
-					"AQAAAAAAAAABAAAAaoYAAAAAAABqhgAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					30,
-					1,
-					"left_delete",
-					null,
-					"AQAAANyGAAAAAAAA3IYAAAAAAAABAAAAMg",
-					"AQAAAAAAAAABAAAA3YYAAAAAAADdhgAAAAAAAAAAAAAA0IZA"
-				],
-				[
-					31,
-					1,
-					"insert",
-					{
-						"characters": "4"
-					},
-					"AQAAANyGAAAAAAAA3YYAAAAAAAAAAAAA",
-					"AQAAAAAAAAABAAAA3IYAAAAAAADchgAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					38,
-					1,
-					"paste",
-					null,
-					"AQAAAAuHAAAAAAAAL4gAAAAAAAAaAAAAICAgICAgICAgICAgICAgIDxicj48YnI+ICA",
-					"AQAAAAAAAAABAAAAJYcAAAAAAAALhwAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					41,
-					1,
-					"insert",
-					{
-						"characters": "Ayuntamiento,"
-					},
-					"DQAAAHOFAAAAAAAAdIUAAAAAAAAAAAAAdIUAAAAAAAB1hQAAAAAAAAAAAAB1hQAAAAAAAHaFAAAAAAAAAAAAAHaFAAAAAAAAd4UAAAAAAAAAAAAAd4UAAAAAAAB4hQAAAAAAAAAAAAB4hQAAAAAAAHmFAAAAAAAAAAAAAHmFAAAAAAAAeoUAAAAAAAAAAAAAeoUAAAAAAAB7hQAAAAAAAAAAAAB7hQAAAAAAAHyFAAAAAAAAAAAAAHyFAAAAAAAAfYUAAAAAAAAAAAAAfYUAAAAAAAB+hQAAAAAAAAAAAAB+hQAAAAAAAH+FAAAAAAAAAAAAAH+FAAAAAAAAgIUAAAAAAAAAAAAA",
-					"AQAAAAAAAAABAAAAc4UAAAAAAABzhQAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					42,
-					1,
-					"insert",
-					{
-						"characters": " "
-					},
-					"AQAAAICFAAAAAAAAgYUAAAAAAAAAAAAA",
-					"AQAAAAAAAAABAAAAgIUAAAAAAACAhQAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					43,
-					2,
-					"left_delete",
-					null,
-					"AgAAAICFAAAAAAAAgIUAAAAAAAABAAAAIH+FAAAAAAAAf4UAAAAAAAABAAAALA",
-					"AQAAAAAAAAABAAAAgYUAAAAAAACBhQAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					44,
-					1,
-					"insert",
-					{
-						"characters": " de"
-					},
-					"AwAAAH+FAAAAAAAAgIUAAAAAAAAAAAAAgIUAAAAAAACBhQAAAAAAAAAAAACBhQAAAAAAAIKFAAAAAAAAAAAAAA",
-					"AQAAAAAAAAABAAAAf4UAAAAAAAB/hQAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					45,
-					1,
-					"insert",
-					{
-						"characters": " "
-					},
-					"AQAAAIKFAAAAAAAAg4UAAAAAAAAAAAAA",
-					"AQAAAAAAAAABAAAAgoUAAAAAAACChQAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					48,
-					1,
-					"insert",
-					{
-						"characters": "Iglesia"
-					},
-					"BwAAAPSFAAAAAAAA9YUAAAAAAAAAAAAA9YUAAAAAAAD2hQAAAAAAAAAAAAD2hQAAAAAAAPeFAAAAAAAAAAAAAPeFAAAAAAAA+IUAAAAAAAAAAAAA+IUAAAAAAAD5hQAAAAAAAAAAAAD5hQAAAAAAAPqFAAAAAAAAAAAAAPqFAAAAAAAA+4UAAAAAAAAAAAAA",
-					"AQAAAAAAAAABAAAA9IUAAAAAAAD0hQAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					49,
-					1,
-					"insert",
-					{
-						"characters": " de"
-					},
-					"AwAAAPuFAAAAAAAA/IUAAAAAAAAAAAAA/IUAAAAAAAD9hQAAAAAAAAAAAAD9hQAAAAAAAP6FAAAAAAAAAAAAAA",
-					"AQAAAAAAAAABAAAA+4UAAAAAAAD7hQAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					50,
-					1,
-					"insert",
-					{
-						"characters": " "
-					},
-					"AQAAAP6FAAAAAAAA/4UAAAAAAAAAAAAA",
-					"AQAAAAAAAAABAAAA/oUAAAAAAAD+hQAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					53,
-					1,
-					"insert",
-					{
-						"characters": "Embalse"
-					},
-					"BwAAAJqGAAAAAAAAm4YAAAAAAAAAAAAAm4YAAAAAAACchgAAAAAAAAAAAACchgAAAAAAAJ2GAAAAAAAAAAAAAJ2GAAAAAAAAnoYAAAAAAAAAAAAAnoYAAAAAAACfhgAAAAAAAAAAAACfhgAAAAAAAKCGAAAAAAAAAAAAAKCGAAAAAAAAoYYAAAAAAAAAAAAA",
-					"AQAAAAAAAAABAAAAmoYAAAAAAACahgAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					54,
-					1,
-					"insert",
-					{
-						"characters": " de"
-					},
-					"AwAAAKGGAAAAAAAAooYAAAAAAAAAAAAAooYAAAAAAACjhgAAAAAAAAAAAACjhgAAAAAAAKSGAAAAAAAAAAAAAA",
-					"AQAAAAAAAAABAAAAoYYAAAAAAAChhgAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					55,
-					1,
-					"insert",
-					{
-						"characters": " "
-					},
-					"AQAAAKSGAAAAAAAApYYAAAAAAAAAAAAA",
-					"AQAAAAAAAAABAAAApIYAAAAAAACkhgAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					61,
-					1,
-					"paste",
-					null,
-					"AQAAABaHAAAAAAAAIYcAAAAAAAAAAAAA",
-					"AQAAAAAAAAABAAAAFocAAAAAAAAWhwAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					64,
-					1,
-					"paste",
-					null,
-					"AQAAALyHAAAAAAAAx4cAAAAAAAAAAAAA",
-					"AQAAAAAAAAABAAAAvIcAAAAAAAC8hwAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					67,
-					1,
-					"paste",
-					null,
-					"AQAAADiIAAAAAAAAQ4gAAAAAAAAAAAAA",
-					"AQAAAAAAAAABAAAAOIgAAAAAAAA4iAAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					70,
-					1,
-					"insert",
-					{
-						"characters": "6"
-					},
-					"AQAAAKiHAAAAAAAAqYcAAAAAAAABAAAAMw",
-					"AQAAAAAAAAABAAAAqYcAAAAAAACohwAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					73,
-					1,
-					"insert",
-					{
-						"characters": "7"
-					},
-					"AQAAACSIAAAAAAAAJYgAAAAAAAAAAAAA",
-					"AQAAAAAAAAABAAAAJIgAAAAAAAAkiAAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					74,
-					1,
-					"right_delete",
-					null,
-					"AQAAACWIAAAAAAAAJYgAAAAAAAABAAAANA",
-					"AQAAAAAAAAABAAAAJYgAAAAAAAAliAAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					81,
-					1,
-					"insert",
-					{
-						"characters": "\n"
-					},
-					"AgAAAFSHAAAAAAAAVYcAAAAAAAAAAAAAVYcAAAAAAABlhwAAAAAAAAAAAAA",
-					"AQAAAAAAAAABAAAAVIcAAAAAAABUhwAAAAAAAAAAAAAAAPC/"
-				],
-				[
-					83,
-					1,
-					"paste",
-					null,
-					"AQAAAFWHAAAAAAAA+ocAAAAAAAAAAAAA",
-					"AQAAAAAAAAABAAAAVYcAAAAAAABVhwAAAAAAAAAAAAAAAAAA"
-				],
-				[
-					86,
-					1,
-					"insert",
-					{
-						"characters": "5"
-					},
-					"AQAAAKeHAAAAAAAAqIcAAAAAAAABAAAANA",
-					"AQAAAAAAAAABAAAAp4cAAAAAAACohwAAAAAAAAAAAAAAAPC/"
+					"AgAAAMchAAAAAAAAxyEAAAAAAAAcAQAAICAgICAgICAgICAgICAgICAgICA8IS0tIDxwPjxpbWcgY2xhc3M9ImltZy1mbHVpZCByaWdodF9zIiBzcmM9Ii4uL2ltYWdzL2Jsb2cvYmxvZzIxL0FTSVIyX2NsYXNlLmpwZyIgYWx0PSJBU0lSMl9jbGFzZSIvPiAtLT4KICAgICAgICAgICAgICAgICAgICAgICAgPGltZyBjbGFzcz0iaW1nLWZsdWlkIHJpZ2h0X3MiIHNyYz0iLi4vaW1hZ3MvZ3VhZGEvaGlzdG9yaWEvZ3VfaGlfMi9oMl9pMV9QYWxhY2lvX0FudG9uaW9fTWVuZG96YS5qcGciIGFsdD0iUGFsYWNpbyBBbnRvbmlvIE1lbmRvemEiLz7GIQAAAAAAAMYhAAAAAAAAAQAAAAo",
+					"AQAAAAAAAAABAAAA4yIAAAAAAADHIQAAAAAAAAAAAAAAAPC/"
 				]
 			]
 		}
@@ -480,13 +184,24 @@
 	"expanded_folders":
 	[
 		"/G/Documentos/diarioingeniero",
+		"/G/Documentos/diarioingeniero/blog",
+		"/G/Documentos/diarioingeniero/eco",
+		"/G/Documentos/diarioingeniero/emprender",
+		"/G/Documentos/diarioingeniero/emprender/wa_fr",
+		"/G/Documentos/diarioingeniero/emprender/wa_uk",
 		"/G/Documentos/diarioingeniero/lm_brianda_20",
+		"/G/Documentos/diarioingeniero/mis_sitios",
+		"/G/Documentos/diarioingeniero/mis_sitios/gc",
+		"/G/Documentos/diarioingeniero/mis_sitios/gu",
 		"/G/Documentos/diarioingeniero/viajes",
 		"/G/Documentos/diarioingeniero/viajes/europa",
 		"/G/Documentos/diarioingeniero/viajes/iberia"
 	],
 	"file_history":
 	[
+		"/G/Documentos/diarioingeniero/viajes/europa/viajes1_5_irlanda_es.html",
+		"/G/Documentos/diarioingeniero/viajes/europa/viajes1_4_irlanda_es.html",
+		"/G/Documentos/diarioingeniero/viajes/iberia/viajes26_2_iberia_es.html",
 		"/G/Documentos/diarioingeniero/viajes/iberia/viajes26_5_iberia_es.html",
 		"/G/Documentos/diarioingeniero/viajes/iberia/viajes30_2_iberia_es.html",
 		"/G/Documentos/diarioingeniero/viajes/iberia/viajes26_3_iberia_es.html",
@@ -514,8 +229,6 @@
 		"/G/Documentos/diarioingeniero/viajes/iberia/viajes25_1_iberia_en.html",
 		"/G/Documentos/diarioingeniero/blog_10_es.html",
 		"/C/Program Files/Git/ReleaseNotes.html",
-		"/G/Documentos/diarioingeniero/viajes/europa/viajes1_5_irlanda_es.html",
-		"/G/Documentos/diarioingeniero/viajes/europa/viajes1_4_irlanda_es.html",
 		"/G/Documentos/diarioingeniero/viajes/europa/viajes1_3_irlanda_es.html",
 		"/G/Documentos/diarioingeniero/viajes/europa/viajes1_2_irlanda_es.html",
 		"/G/Documentos/diarioingeniero/viajes/iberia/viajes27_1_iberia_es.html",
@@ -613,12 +326,11 @@
 		"/G/Documentos/diarioingeniero/blog/blog16_uk_london_es.html",
 		"/G/Documentos/diarioingeniero/blog/blog16_uk_stratford_es.html",
 		"/G/Documentos/diarioingeniero/blog/blog17_es_canarias_es.html",
-		"/G/Documentos/diarioingeniero/blog/blog16_uk_fleet_en.html",
-		"/G/Documentos/diarioingeniero/blog/blog16_uk_fleet_es.html"
+		"/G/Documentos/diarioingeniero/blog/blog16_uk_fleet_en.html"
 	],
 	"find":
 	{
-		"height": 36.0
+		"height": 63.4285714286
 	},
 	"find_in_files":
 	{
@@ -637,6 +349,7 @@
 		"case_sensitive": true,
 		"find_history":
 		[
+			"                                               \n",
 			"<script async src=\"https://pagead2.googlesyndication.com",
 			"España",
 			"españa",
@@ -763,8 +476,7 @@
 			".svg/130px",
 			".svg/75px",
 			".svg/150px",
-			".svg/113px",
-			".svg/768px"
+			".svg/113px"
 		],
 		"highlight": true,
 		"in_selection": false,
@@ -916,20 +628,20 @@
 			[
 				{
 					"buffer": 0,
-					"file": "viajes/iberia/viajes26_2_iberia_es.html",
+					"file": "blog/blog26_es_la_linea_es.html",
 					"selected": true,
 					"semi_transient": false,
 					"settings":
 					{
-						"buffer_size": 67385,
+						"buffer_size": 28319,
 						"regions":
 						{
 						},
 						"selection":
 						[
 							[
-								34728,
-								34728
+								8646,
+								8646
 							]
 						],
 						"settings":
@@ -939,27 +651,12 @@
 							{
 								"close":
 								{
-									"1":
-									[
-										34740,
-										34741
-									]
 								},
 								"icon":
 								{
-									"1":
-									[
-										"Packages/BracketHighlighter/icons/double_quote.png",
-										"region.greenish"
-									]
 								},
 								"open":
 								{
-									"1":
-									[
-										34688,
-										34689
-									]
 								},
 								"unmatched":
 								{
@@ -1028,7 +725,7 @@
 							"translate_tabs_to_spaces": true
 						},
 						"translation.x": 0.0,
-						"translation.y": 6054.85714286,
+						"translation.y": 1737.14285714,
 						"zoom_level": 1.0
 					},
 					"stack_index": 0,
@@ -1040,7 +737,7 @@
 	],
 	"incremental_find":
 	{
-		"height": 36.0
+		"height": 63.4285714286
 	},
 	"input":
 	{
@@ -1126,7 +823,7 @@
 	"project": "mi_web.sublime-project",
 	"replace":
 	{
-		"height": 68.5714285714
+		"height": 123.428571429
 	},
 	"save_all_on_build": true,
 	"select_file":
@@ -1165,7 +862,7 @@
 	"show_open_files": false,
 	"show_tabs": true,
 	"side_bar_visible": true,
-	"side_bar_width": 344.0,
+	"side_bar_width": 364.0,
 	"status_bar_visible": true,
 	"template_settings":
 	{
